@@ -5252,6 +5252,19 @@
       ],
       "prs": [
         {
+          "number": 166,
+          "state": "MERGED",
+          "mergedAt": "2026-04-26T10:06:39Z",
+          "closedAt": "2026-04-26T10:06:39Z",
+          "title": "fix: replace non-existent tool names with correct Claude Code tool names in steering.md",
+          "updatedAt": "2026-04-26T10:06:39Z",
+          "createdAt": "2026-04-23T00:40:43Z",
+          "outcome": "merged",
+          "fingerprints": [],
+          "rule_ids": [],
+          "stale_90d_emitted": false
+        },
+        {
           "number": 167,
           "state": "CLOSED",
           "mergedAt": null,
@@ -8249,6 +8262,23 @@
       ],
       "prs": [
         {
+          "number": 28,
+          "state": "CLOSED",
+          "mergedAt": null,
+          "closedAt": "2026-04-30T13:34:04Z",
+          "title": "fix(golang-graphql): mark skill as user-invocable to prevent silent auto-load of placeholder",
+          "updatedAt": "2026-04-30T13:34:04Z",
+          "createdAt": "2026-04-29T18:42:11Z",
+          "outcome": "rejected",
+          "fingerprints": [
+            "sha256:fc18ede135a03251c576fe72a0db46680e1c2ed4d4d5804cf74ffcfcc11c874d"
+          ],
+          "rule_ids": [
+            "BUG-empty-body"
+          ],
+          "stale_90d_emitted": false
+        },
+        {
           "number": 29,
           "state": "CLOSED",
           "mergedAt": null,
@@ -9216,6 +9246,19 @@
       ],
       "prs": [
         {
+          "number": 74,
+          "state": "CLOSED",
+          "mergedAt": null,
+          "closedAt": "2026-04-28T09:44:55Z",
+          "title": "fix: add missing name field to docs-manager OpenCode agent",
+          "updatedAt": "2026-04-28T09:44:55Z",
+          "createdAt": "2026-04-20T12:34:19Z",
+          "outcome": "rejected",
+          "fingerprints": [],
+          "rule_ids": [],
+          "stale_90d_emitted": false
+        },
+        {
           "number": 75,
           "state": "CLOSED",
           "mergedAt": null,
@@ -9677,6 +9720,19 @@
           ],
           "stale_90d_emitted": false,
           "fingerprints_backfilled": true
+        },
+        {
+          "number": 490,
+          "state": "MERGED",
+          "mergedAt": "2026-04-17T17:15:29Z",
+          "closedAt": "2026-04-17T17:15:29Z",
+          "title": "fix: add missing YAML frontmatter to codebase-cleanup commands",
+          "updatedAt": "2026-04-17T17:15:51Z",
+          "createdAt": "2026-04-17T12:54:10Z",
+          "outcome": "merged",
+          "fingerprints": [],
+          "rule_ids": [],
+          "stale_90d_emitted": false
         },
         {
           "number": 491,
