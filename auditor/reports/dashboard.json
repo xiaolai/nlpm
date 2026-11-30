@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T22:31:49Z",
+  "generated_at": "2026-11-30T22:31:33Z",
   "since": null,
   "summary": {
-    "total_repos": 324,
+    "total_repos": 326,
     "total_findings": 6252,
     "high_findings": 2421,
     "total_advisories": 22,
@@ -2784,6 +2784,18 @@
       "vocab_drift_high": 0
     },
     {
+      "repo": "MengTo/Skills",
+      "status": "discovered",
+      "stars": 8711,
+      "score": null,
+      "security": null,
+      "total_findings": 0,
+      "high_findings": 0,
+      "medium_findings": 0,
+      "vocab_drift_count": 0,
+      "vocab_drift_high": 0
+    },
+    {
       "repo": "Nanako0129/sepia",
       "status": "audited",
       "stars": 2355,
@@ -3677,6 +3689,18 @@
       "stars": 1680,
       "score": 94,
       "security": "REVIEW",
+      "total_findings": 0,
+      "high_findings": 0,
+      "medium_findings": 0,
+      "vocab_drift_count": 0,
+      "vocab_drift_high": 0
+    },
+    {
+      "repo": "tradermonty/claude-trading-skills",
+      "status": "discovered",
+      "stars": 9118,
+      "score": null,
+      "security": null,
       "total_findings": 0,
       "high_findings": 0,
       "medium_findings": 0,
@@ -6889,6 +6913,16 @@
         "status_check": 6,
         "proposals_prepared": 1,
         "finding_outcome": 4,
+        "report_generated": 1,
+        "dashboard_rendered": 1
+      }
+    },
+    {
+      "day": "2026-11-30",
+      "counts": {
+        "status_check": 6,
+        "search_complete": 1,
+        "finding_outcome": 1,
         "report_generated": 1
       }
     }
