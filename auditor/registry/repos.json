@@ -6202,23 +6202,6 @@
           "stale_90d_emitted": false
         },
         {
-          "number": 6633,
-          "state": "MERGED",
-          "mergedAt": "2026-05-06T07:15:48Z",
-          "closedAt": "2026-05-06T07:15:48Z",
-          "title": "fix(fluid): close unclosed double-quote in Dataset tieredstore YAML template",
-          "updatedAt": "2026-05-06T07:15:48Z",
-          "createdAt": "2026-04-27T07:08:31Z",
-          "outcome": "merged",
-          "fingerprints": [
-            "sha256:48e59502353a5665adbede1b06db2a69a4c2002e968ccfb44ef622d00910b90a"
-          ],
-          "rule_ids": [
-            "BUG-yaml-syntax-error"
-          ],
-          "stale_90d_emitted": false
-        },
-        {
           "number": 6634,
           "state": "MERGED",
           "mergedAt": "2026-05-06T07:16:19Z",
