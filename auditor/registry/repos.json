@@ -619,19 +619,6 @@
           "stale_90d_emitted": true
         },
         {
-          "number": 183,
-          "state": "OPEN",
-          "mergedAt": null,
-          "closedAt": null,
-          "title": "fix: add missing YAML frontmatter to audit-project reference docs",
-          "updatedAt": "2026-04-21T18:28:09Z",
-          "createdAt": "2026-04-21T18:28:09Z",
-          "outcome": "open",
-          "fingerprints": [],
-          "rule_ids": [],
-          "stale_90d_emitted": true
-        },
-        {
           "number": 184,
           "state": "OPEN",
           "mergedAt": null,
