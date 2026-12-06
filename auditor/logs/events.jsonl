@@ -5455,3 +5455,5 @@
 {"timestamp":"2026-12-05T20:20:21Z","workflow":"track","event":"status_check","run_id":"47563540617","run_number":1388,"data":{"contributed":50,"tracked":45,"case_study_ready":46,"rule_adopted":1}}
 {"timestamp":"2026-12-05T22:03:01Z","workflow":"daily-report","event":"report_generated","run_id":"47574614095","run_number":246,"data":{"total_repos":326}}
 {"timestamp":"2026-12-05T22:32:01Z","workflow":"dashboard","event":"dashboard_rendered","run_id":"47577414002","run_number":202,"data":{"repos":326,"findings":6252,"advisories":22}}
+{"timestamp":"2026-12-06T00:05:12Z","workflow":"suppressions","event":"search_failed","run_id":"47585836068","run_number":33,"data":{"reason":"gh api search returned non-zero — partial or empty results"}}
+{"timestamp":"2026-12-06T00:05:12Z","workflow":"suppressions","event":"scan_complete","run_id":"47585836068","run_number":33,"data":{"candidates":0,"emitted":0,"skipped_self":0,"skipped_dup":0,"skipped_no_overrides":0,"search_ok":false}}
