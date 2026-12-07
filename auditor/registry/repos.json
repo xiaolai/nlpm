@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_discovery": "2026-11-30T06:08:34Z",
+    "last_discovery": "2026-12-07T06:08:54Z",
     "total_audited": 12,
     "total_contributed": 6,
-    "total_discovered": 310
+    "total_discovered": 313
   },
   "repos": {
     "0xNyk/council-of-high-intelligence": {
@@ -10374,6 +10374,36 @@
       "status": "discovered",
       "score": null,
       "audit_issue": 1888,
+      "prs": []
+    },
+    "Ryze-AI-Adgent/marketing-engineering-skills": {
+      "discovered": "2026-12-07T06:08:54Z",
+      "stars": 9212,
+      "artifacts": 50,
+      "description": "Claude skills for marketing: 49 free marketing skills for Claude Code and claude.ai (Google Ads, Meta Ads, SEO, AI visibility) + the Ryze Google Ads MCP / Meta Ads MCP: claude mcp add ryze --transport http https://connector.get-ryze.ai/mcp",
+      "status": "discovered",
+      "score": null,
+      "audit_issue": 1948,
+      "prs": []
+    },
+    "dhicoc/dsh-reverse-skill": {
+      "discovered": "2026-12-07T06:08:54Z",
+      "stars": 530,
+      "artifacts": 46,
+      "description": "Complete reverse-skill (88 SKILL.md) as a DeepSeek Harness (dsh) Cordis plugin — reverse engineering, authorized pentesting and security research skill pack.",
+      "status": "discovered",
+      "score": null,
+      "audit_issue": 1949,
+      "prs": []
+    },
+    "everyinfra/everyinfra-agent-plugins": {
+      "discovered": "2026-12-07T06:08:54Z",
+      "stars": 1345,
+      "artifacts": 47,
+      "description": "EveryInfra MCP server & agent plugin: scraper API for TikTok, Instagram, Amazon, YouTube, Xiaohongshu & Douyin. 750 data APIs across 110 platforms, from $0.56/1K calls. For Claude Code, Cursor, Codex.",
+      "status": "discovered",
+      "score": null,
+      "audit_issue": 1950,
       "prs": []
     }
   }
