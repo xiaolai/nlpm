@@ -502,7 +502,7 @@
     "BUG-broken-reference": {
       "total_hits": 154,
       "led_to_merged_pr": 9,
-      "led_to_rejected_pr": 3,
+      "led_to_rejected_pr": 5,
       "self_false_positive": 0,
       "maintainer_rejected": 1,
       "downstream_suppressions": 0,
@@ -6108,10 +6108,10 @@
     "last_updated": "2026-04-10",
     "total_events": 16,
     "total_audits": 10,
-    "total_prs_submitted": 323,
+    "total_prs_submitted": 322,
     "total_prs_merged": 128,
     "total_prs_rejected": 77,
     "total_prs_applied_separately": 33,
-    "updated_at": "2026-12-06T22:03:11.141607Z"
+    "updated_at": "2026-12-07T22:03:12.521215Z"
   }
 }
