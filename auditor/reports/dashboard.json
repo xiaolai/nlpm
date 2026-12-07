@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06T22:31:56Z",
+  "generated_at": "2026-12-07T22:31:42Z",
   "since": null,
   "summary": {
-    "total_repos": 326,
+    "total_repos": 329,
     "total_findings": 6252,
     "high_findings": 2421,
     "total_advisories": 22,
@@ -2892,6 +2892,18 @@
       "vocab_drift_high": 0
     },
     {
+      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "status": "discovered",
+      "stars": 9212,
+      "score": null,
+      "security": null,
+      "total_findings": 0,
+      "high_findings": 0,
+      "medium_findings": 0,
+      "vocab_drift_count": 0,
+      "vocab_drift_high": 0
+    },
+    {
       "repo": "Trystan-SA/product-engineer-skills",
       "status": "discovered",
       "stars": 2066,
@@ -3192,6 +3204,18 @@
       "vocab_drift_high": 0
     },
     {
+      "repo": "dhicoc/dsh-reverse-skill",
+      "status": "discovered",
+      "stars": 530,
+      "score": null,
+      "security": null,
+      "total_findings": 0,
+      "high_findings": 0,
+      "medium_findings": 0,
+      "vocab_drift_count": 0,
+      "vocab_drift_high": 0
+    },
+    {
       "repo": "diet103/claude-code-infrastructure-showcase",
       "status": "audited",
       "stars": null,
@@ -3209,6 +3233,18 @@
       "stars": null,
       "score": 90,
       "security": "REVIEW",
+      "total_findings": 0,
+      "high_findings": 0,
+      "medium_findings": 0,
+      "vocab_drift_count": 0,
+      "vocab_drift_high": 0
+    },
+    {
+      "repo": "everyinfra/everyinfra-agent-plugins",
+      "status": "discovered",
+      "stars": 1345,
+      "score": null,
+      "security": null,
       "total_findings": 0,
       "high_findings": 0,
       "medium_findings": 0,
@@ -6975,6 +7011,16 @@
         "status_check": 6,
         "proposals_prepared": 1,
         "finding_outcome": 2,
+        "report_generated": 1,
+        "dashboard_rendered": 1
+      }
+    },
+    {
+      "day": "2026-12-07",
+      "counts": {
+        "status_check": 6,
+        "search_complete": 1,
+        "finding_outcome": 1,
         "report_generated": 1
       }
     }
