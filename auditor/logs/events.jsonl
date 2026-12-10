@@ -5496,3 +5496,9 @@
 {"timestamp":"2026-12-09T22:03:51Z","workflow":"daily-report","event":"report_generated","run_id":"48416036047","run_number":250,"data":{"total_repos":329}}
 {"timestamp":"2026-12-09T22:32:04Z","workflow":"dashboard","event":"dashboard_rendered","run_id":"48421198983","run_number":206,"data":{"repos":329,"findings":6252,"advisories":22}}
 {"timestamp":"2026-12-10T00:37:29Z","workflow":"track","event":"status_check","run_id":"48439527492","run_number":1413,"data":{"contributed":50,"tracked":45,"case_study_ready":46,"rule_adopted":1}}
+{"timestamp":"2026-12-10T04:16:47Z","workflow":"track","event":"finding_outcome","run_id":"48470135901","run_number":1414,"data":{"pr":"ccplugins/awesome-claude-code-plugins#193","pr_state":"closed_unmerged","fingerprints":[],"rule_ids":[]}}
+{"timestamp":"2026-12-10T04:16:48Z","workflow":"track","event":"finding_outcome","run_id":"48470135901","run_number":1414,"data":{"pr":"ccplugins/awesome-claude-code-plugins#194","pr_state":"closed_unmerged","fingerprints":[],"rule_ids":[]}}
+{"timestamp":"2026-12-10T04:16:49Z","workflow":"track","event":"finding_outcome","run_id":"48470135901","run_number":1414,"data":{"pr":"ccplugins/awesome-claude-code-plugins#195","pr_state":"closed_unmerged","fingerprints":[],"rule_ids":[]}}
+{"timestamp":"2026-12-10T04:16:50Z","workflow":"track","event":"finding_outcome","run_id":"48470135901","run_number":1414,"data":{"pr":"ccplugins/awesome-claude-code-plugins#196","pr_state":"merged","fingerprints":[],"rule_ids":[]}}
+{"timestamp":"2026-12-10T04:16:50Z","workflow":"track","event":"finding_outcome","run_id":"48470135901","run_number":1414,"data":{"pr":"ccplugins/awesome-claude-code-plugins#197","pr_state":"merged","fingerprints":[],"rule_ids":[]}}
+{"timestamp":"2026-12-10T04:24:02Z","workflow":"track","event":"status_check","run_id":"48470135901","run_number":1414,"data":{"contributed":49,"tracked":46,"case_study_ready":47,"rule_adopted":1}}
