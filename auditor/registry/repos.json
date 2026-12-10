@@ -3860,12 +3860,79 @@
         196,
         197
       ],
-      "prs": [],
+      "prs": [
+        {
+          "number": 193,
+          "state": "CLOSED",
+          "mergedAt": null,
+          "closedAt": "2026-11-06T03:48:11Z",
+          "title": "fix: correct agent name mismatch in enterprise-integrator-architect",
+          "updatedAt": "2026-11-06T03:48:11Z",
+          "createdAt": "2026-04-21T06:42:27Z",
+          "outcome": "rejected",
+          "fingerprints": [],
+          "rule_ids": [],
+          "stale_90d_emitted": false
+        },
+        {
+          "number": 194,
+          "state": "CLOSED",
+          "mergedAt": null,
+          "closedAt": "2026-11-06T03:48:11Z",
+          "title": "fix: correct agent name mismatch in ceo-quality-controller-agent",
+          "updatedAt": "2026-11-06T03:48:11Z",
+          "createdAt": "2026-04-21T06:42:51Z",
+          "outcome": "rejected",
+          "fingerprints": [],
+          "rule_ids": [],
+          "stale_90d_emitted": false
+        },
+        {
+          "number": 195,
+          "state": "CLOSED",
+          "mergedAt": null,
+          "closedAt": "2026-11-06T03:48:11Z",
+          "title": "fix: remove erroneous numeric prefix from problem-solver-specialist name",
+          "updatedAt": "2026-11-06T03:48:12Z",
+          "createdAt": "2026-04-21T06:43:15Z",
+          "outcome": "rejected",
+          "fingerprints": [],
+          "rule_ids": [],
+          "stale_90d_emitted": false
+        },
+        {
+          "number": 196,
+          "state": "MERGED",
+          "mergedAt": "2026-08-12T12:10:04Z",
+          "closedAt": "2026-08-12T12:10:04Z",
+          "title": "fix: add missing tools declarations to agent-sdk-verifier agents",
+          "updatedAt": "2026-08-12T12:10:05Z",
+          "createdAt": "2026-04-21T06:43:49Z",
+          "outcome": "merged",
+          "fingerprints": [],
+          "rule_ids": [],
+          "stale_90d_emitted": false
+        },
+        {
+          "number": 197,
+          "state": "MERGED",
+          "mergedAt": "2026-08-12T12:10:09Z",
+          "closedAt": "2026-08-12T12:10:09Z",
+          "title": "fix: validate $ARGUMENTS path before shell interpolation in optimize command",
+          "updatedAt": "2026-08-12T12:10:09Z",
+          "createdAt": "2026-04-21T06:44:31Z",
+          "outcome": "merged",
+          "fingerprints": [],
+          "rule_ids": [],
+          "stale_90d_emitted": false
+        }
+      ],
       "rule_adopted": false,
       "score": 78,
       "security": "CLEAR",
-      "status": "contributed",
-      "strategy": "progressive"
+      "status": "tracked",
+      "strategy": "progressive",
+      "case_study_candidate": true
     },
     "centminmod/my-claude-code-setup": {
       "artifacts": 31,
