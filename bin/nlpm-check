@@ -378,7 +378,7 @@ def check_unregistered_skills(plugin_root: Path, manifest: dict, findings: list[
                 findings.append(Finding(
                     confidence="high",
                     rule="manifest-disk-diff",
-                    path=str(skill.relative_to(plugin_root)),
+                    path=_rel(skill, plugin_root),
                     line=0,
                     message="SKILL.md outside canonical paths and not declared in plugin.json `skills`",
                     fix='Add a `"skills": "skills/"` entry to plugin.json, or move the skill to a canonical path',
@@ -392,10 +392,10 @@ def check_unregistered_skills(plugin_root: Path, manifest: dict, findings: list[
             findings.append(Finding(
                 confidence="high",
                 rule="manifest-disk-diff",
-                path=str(skill.relative_to(plugin_root)),
+                path=_rel(skill, plugin_root),
                 line=0,
                 message="SKILL.md exists on disk but not registered by plugin.json `skills`",
-                fix=f"Add `{skill.parent.relative_to(plugin_root)}/` to plugin.json `skills` array",
+                fix=f"Add `{_rel(skill.parent, plugin_root)}/` to plugin.json `skills` array",
             ))
 
 
@@ -424,10 +424,10 @@ def check_unregistered_markdown(
             findings.append(Finding(
                 confidence="high",
                 rule="manifest-disk-diff",
-                path=str(md.relative_to(plugin_root)),
+                path=_rel(md, plugin_root),
                 line=0,
                 message=f"{key} file on disk but not registered by plugin.json `{key}`",
-                fix=f"Add `{md.relative_to(plugin_root)}` to plugin.json `{key}` array",
+                fix=f"Add `{_rel(md, plugin_root)}` to plugin.json `{key}` array",
             ))
 
 
@@ -435,7 +435,7 @@ def check_skill_frontmatter(plugin_root: Path, findings: list[Finding], nested_s
     """Every SKILL.md must have `name` and `description` per the spec."""
     SKILL_NAME_RE = re.compile(r"^[a-z][a-z0-9-]{0,63}$")
     for skill in walk_skill_files(plugin_root, nested_skip=nested_skip):
-        rel = skill.relative_to(plugin_root)
+        rel = _rel(skill, plugin_root)
         try:
             text = skill.read_text(encoding="utf-8")
         except OSError as e:
@@ -502,7 +502,7 @@ def check_skill_frontmatter(plugin_root: Path, findings: list[Finding], nested_s
 def check_agent_frontmatter(plugin_root: Path, findings: list[Finding], nested_skip: set[Path] | None = None) -> None:
     """Every agent markdown file must have `name` and `description` in its frontmatter."""
     for agent in walk_markdown_in_roots(plugin_root, CANONICAL_AGENT_ROOTS, nested_skip=nested_skip):
-        rel = agent.relative_to(plugin_root)
+        rel = _rel(agent, plugin_root)
         try:
             text = agent.read_text(encoding="utf-8")
         except OSError as e:
@@ -549,7 +549,7 @@ def check_command_frontmatter(plugin_root: Path, findings: list[Finding], nested
     """Commands require `description`. `name` is explicitly optional
     (falls back to filename) per <https://code.claude.com/docs/en/slash-commands>."""
     for cmd in walk_markdown_in_roots(plugin_root, CANONICAL_COMMAND_ROOTS, nested_skip=nested_skip):
-        rel = cmd.relative_to(plugin_root)
+        rel = _rel(cmd, plugin_root)
         try:
             text = cmd.read_text(encoding="utf-8")
         except OSError as e:
@@ -646,6 +646,16 @@ def check_hook_event_names(plugin_root: Path, findings: list[Finding]) -> None:
 
 
 # ----- helpers -----
+
+def _rel(path: Path, root: Path) -> str:
+    """Path relative to root, always with `/` separators.
+
+    Findings name paths as plugin.json writes them, and the fix hints
+    are pasted into plugin.json, so the output must not depend on the
+    OS separator (Windows would otherwise print `agents\\foo.md`).
+    """
+    return path.relative_to(root).as_posix()
+
 
 def _is_under(child: Path, parent: Path) -> bool:
     try:
@@ -788,7 +798,7 @@ def render_human_multi(
     for plugin_root, findings in results:
         if not findings:
             continue
-        rel = plugin_root.relative_to(repo_root.resolve()) if _is_under(plugin_root, repo_root.resolve()) else plugin_root
+        rel = _rel(plugin_root, repo_root.resolve()) if _is_under(plugin_root, repo_root.resolve()) else plugin_root.as_posix()
         high = [f for f in findings if f.confidence == "high"]
         med = [f for f in findings if f.confidence == "medium"]
         low = [f for f in findings if f.confidence == "low"]
