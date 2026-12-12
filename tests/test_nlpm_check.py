@@ -189,6 +189,16 @@ class TestNlpmCheck(unittest.TestCase):
         code, _out, _ = self.run_check()
         self.assertEqual(code, 0)
 
+    def test_finding_paths_use_forward_slashes(self) -> None:
+        """Paths in findings and fix hints use `/` on every OS, since the
+        hints are pasted into plugin.json."""
+        from pathlib import PureWindowsPath
+        root = PureWindowsPath("C:\\p")
+        self.assertEqual(
+            nlpm_check._rel(PureWindowsPath("C:\\p\\agents\\missed.md"), root),
+            "agents/missed.md",
+        )
+
     # ----- hook checks -----
 
     def test_hook_event_wrong_case(self) -> None:
