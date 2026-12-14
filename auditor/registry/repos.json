@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_discovery": "2026-12-07T06:08:54Z",
+    "last_discovery": "2026-12-14T06:09:46Z",
     "total_audited": 12,
     "total_contributed": 6,
-    "total_discovered": 313
+    "total_discovered": 315
   },
   "repos": {
     "0xNyk/council-of-high-intelligence": {
@@ -10471,6 +10471,26 @@
       "status": "discovered",
       "score": null,
       "audit_issue": 1950,
+      "prs": []
+    },
+    "ScrapeCreators/social-media-research-skills": {
+      "discovered": "2026-12-14T06:09:46Z",
+      "stars": 9446,
+      "artifacts": 15,
+      "description": "AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries & trends across TikTok, Instagram, YouTube, Reddit, X, LinkedIn & more. Powered by ScrapeCreators. Works with Claude Code, Cursor, Codex, Gemini CLI.",
+      "status": "discovered",
+      "score": null,
+      "audit_issue": 2012,
+      "prs": []
+    },
+    "internet-court/internet-court-skill": {
+      "discovered": "2026-12-14T06:09:46Z",
+      "stars": 7322,
+      "artifacts": 12,
+      "description": "The trust layer for agent-to-agent commerce — natural-language mandates, ERC-7710 delegated permissions, x402 payments, escrow, and dispute resolution as one open, catch-all Agent Skill / Claude Code plugin.",
+      "status": "discovered",
+      "score": null,
+      "audit_issue": 2013,
       "prs": []
     }
   }
