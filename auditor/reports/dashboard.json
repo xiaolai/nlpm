@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-13T22:31:48Z",
+  "generated_at": "2026-12-14T22:32:18Z",
   "since": null,
   "summary": {
-    "total_repos": 329,
+    "total_repos": 331,
     "total_findings": 6252,
     "high_findings": 2421,
     "total_advisories": 22,
@@ -2904,6 +2904,18 @@
       "vocab_drift_high": 0
     },
     {
+      "repo": "ScrapeCreators/social-media-research-skills",
+      "status": "discovered",
+      "stars": 9446,
+      "score": null,
+      "security": null,
+      "total_findings": 0,
+      "high_findings": 0,
+      "medium_findings": 0,
+      "vocab_drift_count": 0,
+      "vocab_drift_high": 0
+    },
+    {
       "repo": "Trystan-SA/product-engineer-skills",
       "status": "discovered",
       "stars": 2066,
@@ -3389,6 +3401,18 @@
       "stars": 2839,
       "score": 91,
       "security": "CLEAR",
+      "total_findings": 0,
+      "high_findings": 0,
+      "medium_findings": 0,
+      "vocab_drift_count": 0,
+      "vocab_drift_high": 0
+    },
+    {
+      "repo": "internet-court/internet-court-skill",
+      "status": "discovered",
+      "stars": 7322,
+      "score": null,
+      "security": null,
       "total_findings": 0,
       "high_findings": 0,
       "medium_findings": 0,
@@ -7074,6 +7098,15 @@
         "scan_complete": 1,
         "status_check": 6,
         "proposals_prepared": 1,
+        "report_generated": 1,
+        "dashboard_rendered": 1
+      }
+    },
+    {
+      "day": "2026-12-14",
+      "counts": {
+        "status_check": 6,
+        "search_complete": 1,
         "report_generated": 1
       }
     }
