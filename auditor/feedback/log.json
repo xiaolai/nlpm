@@ -193,7 +193,7 @@
       "led_to_rejected_pr": 0,
       "self_false_positive": 0,
       "maintainer_rejected": 0,
-      "downstream_suppressions": 21,
+      "downstream_suppressions": 22,
       "verified_fixed": 0,
       "verified_persists": 0,
       "verify_rate": null,
@@ -5744,7 +5744,7 @@
       "led_to_rejected_pr": 0,
       "self_false_positive": 0,
       "maintainer_rejected": 0,
-      "downstream_suppressions": 20,
+      "downstream_suppressions": 22,
       "verified_fixed": 0,
       "verified_persists": 0,
       "verify_rate": null,
@@ -6112,6 +6112,6 @@
     "total_prs_merged": 130,
     "total_prs_rejected": 81,
     "total_prs_applied_separately": 33,
-    "updated_at": "2026-12-19T22:03:27.073612Z"
+    "updated_at": "2026-12-20T22:05:24.506589Z"
   }
 }
