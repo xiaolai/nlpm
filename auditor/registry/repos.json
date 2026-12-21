@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_discovery": "2026-12-14T06:09:46Z",
+    "last_discovery": "2026-12-21T06:07:41Z",
     "total_audited": 12,
     "total_contributed": 6,
-    "total_discovered": 315
+    "total_discovered": 319
   },
   "repos": {
     "0xNyk/council-of-high-intelligence": {
@@ -10491,6 +10491,46 @@
       "status": "discovered",
       "score": null,
       "audit_issue": 2013,
+      "prs": []
+    },
+    "QwenLM/qwen-code": {
+      "discovered": "2026-12-21T06:07:41Z",
+      "stars": 31506,
+      "artifacts": 68,
+      "description": "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
+      "status": "discovered",
+      "score": null,
+      "audit_issue": 2072,
+      "prs": []
+    },
+    "dustinlyons/nixos-config": {
+      "discovered": "2026-12-21T06:07:41Z",
+      "stars": 3662,
+      "artifacts": 5,
+      "description": "Agent-ready NixOS & macOS (nix-darwin) starter template: Nix Flakes, Home Manager, Homebrew, Wayland desktops, disko, and agenix with built-in AGENTS.md & skills",
+      "status": "discovered",
+      "score": null,
+      "audit_issue": 2073,
+      "prs": []
+    },
+    "erkamyaman/safe-anything": {
+      "discovered": "2026-12-21T06:07:41Z",
+      "stars": 1333,
+      "artifacts": 10,
+      "description": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
+      "status": "discovered",
+      "score": null,
+      "audit_issue": 2074,
+      "prs": []
+    },
+    "mcncarl/yichen-skills": {
+      "discovered": "2026-12-21T06:07:41Z",
+      "stars": 5557,
+      "artifacts": 16,
+      "description": "14 skills and one Codex plugin for research, WeChat articles, local data, transcription and publishing. For Claude Code, Codex and compatible agents. Personal non-commercial use.",
+      "status": "discovered",
+      "score": null,
+      "audit_issue": 2075,
       "prs": []
     }
   }

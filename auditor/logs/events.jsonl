@@ -5595,3 +5595,4 @@
 {"timestamp":"2026-12-20T22:32:59Z","workflow":"dashboard","event":"dashboard_rendered","run_id":"50689102317","run_number":217,"data":{"repos":331,"findings":6252,"advisories":22}}
 {"timestamp":"2026-12-21T00:36:56Z","workflow":"track","event":"status_check","run_id":"50700591712","run_number":1479,"data":{"contributed":49,"tracked":46,"case_study_ready":47,"rule_adopted":1}}
 {"timestamp":"2026-12-21T04:22:54Z","workflow":"track","event":"status_check","run_id":"50726075522","run_number":1480,"data":{"contributed":49,"tracked":46,"case_study_ready":47,"rule_adopted":1}}
+{"timestamp":"2026-12-21T06:07:53Z","workflow":"discover","event":"search_complete","run_id":"50740183042","run_number":59,"data":{"candidates":175,"new":61,"worthy":4,"oversized":36}}
