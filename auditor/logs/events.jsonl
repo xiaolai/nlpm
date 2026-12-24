@@ -5624,3 +5624,4 @@
 {"timestamp":"2026-12-24T16:21:49Z","workflow":"track","event":"status_check","run_id":"51621541503","run_number":1501,"data":{"contributed":49,"tracked":46,"case_study_ready":47,"rule_adopted":1}}
 {"timestamp":"2026-12-24T20:19:05Z","workflow":"track","event":"status_check","run_id":"51658589109","run_number":1502,"data":{"contributed":49,"tracked":46,"case_study_ready":47,"rule_adopted":1}}
 {"timestamp":"2026-12-24T22:03:15Z","workflow":"daily-report","event":"report_generated","run_id":"51674860068","run_number":265,"data":{"total_repos":335}}
+{"timestamp":"2026-12-24T22:32:18Z","workflow":"dashboard","event":"dashboard_rendered","run_id":"51678880487","run_number":221,"data":{"repos":335,"findings":6252,"advisories":22}}
