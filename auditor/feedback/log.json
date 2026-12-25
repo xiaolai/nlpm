@@ -241,7 +241,7 @@
     },
     "BUG-missing-frontmatter": {
       "total_hits": 345,
-      "led_to_merged_pr": 27,
+      "led_to_merged_pr": 28,
       "led_to_rejected_pr": 15,
       "self_false_positive": 3,
       "maintainer_rejected": 7,
@@ -6109,9 +6109,9 @@
     "total_events": 16,
     "total_audits": 10,
     "total_prs_submitted": 328,
-    "total_prs_merged": 130,
+    "total_prs_merged": 131,
     "total_prs_rejected": 81,
     "total_prs_applied_separately": 33,
-    "updated_at": "2026-12-24T22:03:15.512334Z"
+    "updated_at": "2026-12-25T22:02:46.452222Z"
   }
 }
