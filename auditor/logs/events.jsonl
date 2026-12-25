@@ -5626,3 +5626,5 @@
 {"timestamp":"2026-12-24T22:03:15Z","workflow":"daily-report","event":"report_generated","run_id":"51674860068","run_number":265,"data":{"total_repos":335}}
 {"timestamp":"2026-12-24T22:32:18Z","workflow":"dashboard","event":"dashboard_rendered","run_id":"51678880487","run_number":221,"data":{"repos":335,"findings":6252,"advisories":22}}
 {"timestamp":"2026-12-25T04:22:13Z","workflow":"track","event":"status_check","run_id":"51722214998","run_number":1504,"data":{"contributed":49,"tracked":46,"case_study_ready":47,"rule_adopted":1}}
+{"timestamp":"2026-12-25T08:11:27Z","workflow":"track","event":"finding_outcome","run_id":"51752926505","run_number":1505,"data":{"pr":"JoasASantos/ClaudeAdvancedPlugins#1","pr_state":"merged","fingerprints":["sha256:c5df290686f7128c5f72987ef75a1d4d33ebf0faf552142b35fee9d590b34152"],"rule_ids":["BUG-missing-frontmatter"]}}
+{"timestamp":"2026-12-25T08:23:25Z","workflow":"track","event":"status_check","run_id":"51752926505","run_number":1505,"data":{"contributed":48,"tracked":47,"case_study_ready":48,"rule_adopted":1}}
