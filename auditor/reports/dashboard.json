@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:32:18Z",
+  "generated_at": "2026-12-25T22:31:55Z",
   "since": null,
   "summary": {
     "total_repos": 335,
@@ -1717,7 +1717,7 @@
     },
     {
       "repo": "JoasASantos/ClaudeAdvancedPlugins",
-      "status": "contributed",
+      "status": "tracked",
       "stars": 154,
       "score": 58,
       "security": "CLEAR",
@@ -7238,6 +7238,15 @@
       "day": "2026-12-24",
       "counts": {
         "status_check": 6,
+        "report_generated": 1,
+        "dashboard_rendered": 1
+      }
+    },
+    {
+      "day": "2026-12-25",
+      "counts": {
+        "status_check": 5,
+        "finding_outcome": 1,
         "report_generated": 1
       }
     }
