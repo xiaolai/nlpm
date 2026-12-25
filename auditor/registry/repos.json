@@ -1096,13 +1096,13 @@
       "prs": [
         {
           "number": 1,
-          "state": "OPEN",
-          "mergedAt": null,
-          "closedAt": null,
+          "state": "MERGED",
+          "mergedAt": "2026-12-25T04:11:21Z",
+          "closedAt": "2026-12-25T04:11:22Z",
           "title": "feat: add description frontmatter to all 56 command files",
-          "updatedAt": "2026-06-27T12:33:18Z",
+          "updatedAt": "2026-12-25T04:11:22Z",
           "createdAt": "2026-06-27T12:33:18Z",
-          "outcome": "open",
+          "outcome": "merged",
           "fingerprints": [
             "sha256:c5df290686f7128c5f72987ef75a1d4d33ebf0faf552142b35fee9d590b34152"
           ],
@@ -1116,8 +1116,9 @@
       "score": 58,
       "security": "CLEAR",
       "stars": 154,
-      "status": "contributed",
-      "strategy": "batched"
+      "status": "tracked",
+      "strategy": "batched",
+      "case_study_candidate": true
     },
     "JuliusBrussee/cavekit": {
       "artifacts": 50,
