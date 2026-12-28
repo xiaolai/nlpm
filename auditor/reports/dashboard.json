@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T22:31:48Z",
+  "generated_at": "2026-12-28T22:31:52Z",
   "since": null,
   "summary": {
     "total_repos": 335,
@@ -7266,6 +7266,15 @@
         "scan_complete": 1,
         "status_check": 6,
         "proposals_prepared": 1,
+        "report_generated": 1,
+        "dashboard_rendered": 1
+      }
+    },
+    {
+      "day": "2026-12-28",
+      "counts": {
+        "status_check": 6,
+        "search_complete": 1,
         "report_generated": 1
       }
     }
