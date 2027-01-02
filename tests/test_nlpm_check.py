@@ -173,6 +173,48 @@ class TestNlpmCheck(unittest.TestCase):
         self.assertEqual(code, 1)
         self.assertIn("missing YAML frontmatter", out)
 
+    def test_skill_with_bom_reports_bom_not_missing_frontmatter(self) -> None:
+        make_plugin(self.tmp, {"name": "p", "skills": "skills/"}, {
+            "skills/foo/SKILL.md": "\ufeff" + SKILL_VALID.format(name="foo"),
+        })
+        code, out, _ = self.run_check()
+        self.assertEqual(code, 1)
+        self.assertIn("skill/bom", out)
+        self.assertNotIn("missing YAML frontmatter", out)
+
+    def test_agent_and_command_with_bom_report_bom(self) -> None:
+        make_plugin(self.tmp, {"name": "p", "agents": "agents/", "commands": "commands/"}, {
+            "agents/a.md": "\ufeff---\nname: a\ndescription: an agent\n---\nbody\n",
+            "commands/c.md": "\ufeff---\ndescription: a command\n---\nbody\n",
+        })
+        code, out, _ = self.run_check()
+        self.assertEqual(code, 1)
+        self.assertIn("agent/bom", out)
+        self.assertIn("command/bom", out)
+        self.assertNotIn("missing YAML frontmatter", out)
+
+    def test_frontmatter_closing_delimiter_at_end_of_file_passes(self) -> None:
+        """A frontmatter-only file has no newline after the closing `---`."""
+        make_plugin(self.tmp, {"name": "p", "commands": "commands/"}, {
+            "commands/foo.md": "---\ndescription: a command\n---",
+        })
+        code, out, _ = self.run_check()
+        self.assertEqual(code, 0, out)
+
+    def test_empty_quoted_description_counts_as_missing(self) -> None:
+        for empty in ('""', "''"):
+            with self.subTest(value=empty):
+                make_plugin(self.tmp, {"name": "p", "skills": "skills/"}, {
+                    "skills/foo/SKILL.md": f"---\nname: foo\ndescription: {empty}\n---\nbody\n",
+                })
+                code, out, _ = self.run_check()
+                self.assertEqual(code, 1)
+                self.assertIn("missing required `description`", out)
+
+    def test_read_frontmatter_keeps_quoted_non_empty_value(self) -> None:
+        fm = nlpm_check.read_frontmatter('---\nname: "foo"\ndescription: \'x\'\n---\n')
+        self.assertEqual(fm, {"name": '"foo"', "description": "'x'"})
+
     def test_command_missing_description(self) -> None:
         make_plugin(self.tmp, {"name": "p", "commands": "commands/"}, {
             "commands/foo.md": "---\nname: foo\n---\nbody",
